@@ -1,44 +1,44 @@
-# Zadanie rekrutacyjne - Test Automation Engineer
+# Recruitment task - Test Automation Engineer
 
-To repozytorium to wycinek naszego frameworka testów automatycznych opartego o Cypress.
-Zawiera kilka testów UI aplikacji e-commerce oraz jeden zestaw testów API.
+This repository is a slice of our Cypress-based automated testing framework.
+It contains a few e-commerce UI tests and one API test suite.
 
-## Struktura
+## Structure
 
 ```
 cypress/
-  e2e/TEST/            specy (Ecom - UI, Services - API)
-  elements/pages/      Page Objecty (metody akcji i walidacji)
-  elements/helpers/    funkcje pomocnicze
-  fixtures/Ecom/       selektory (pliki *Const.js)
-  fixtures/testData/   dane testowe
-  fixtures/API/        endpointy API
-  support/             globalna konfiguracja Cypress
-cypress.config.js      konfiguracja uruchomienia
+  e2e/TEST/            specs (Ecom - UI, Services - API)
+  elements/pages/      Page Objects (action and validation methods)
+  elements/helpers/    helper functions
+  fixtures/Ecom/       selectors (*Const.js files)
+  fixtures/testData/   test data
+  fixtures/API/        API endpoints
+  support/             global Cypress configuration
+cypress.config.js      run configuration
 ```
 
-Konwencje, które stosujemy w zespole:
+Conventions we use on the team:
 
-- Page Objecty są osobne dla każdej platformy, metody zaczynają się od `press*`, `select*`, `type*`, `validate*` itp.,
-  logują swoje działanie przez `cy.log()` i zwracają `this` (łańcuchowanie wywołań).
-- Selektory trzymamy w plikach `*Const.js`, dane w plikach `testData`, adresy endpointów w `fixtures/API`.
-- Każdy test ma w nazwie identyfikator zgłoszenia w formacie `[S4D-XXXXX]`.
-- Sekrety nie trafiają do repozytorium.
+- Page Objects are separate for each platform. Methods start with `press*`, `select*`, `type*`, `validate*`, and so on,
+  log what they do via `cy.log()`, and return `this` (method chaining).
+- Selectors live in `*Const.js` files, data in `testData` files, and endpoint URLs in `fixtures/API`.
+- Every test name includes a ticket id in the format `[S4D-XXXXX]`.
+- Secrets do not go into the repository.
 
-## Zadanie
+## Task
 
-Przejrzyj kod tak, jakbyś robił code review pull requesta od kolegi z zespołu.
+Review the code as if you were doing a code review of a pull request from a teammate.
 
-1. Co jest zrobione dobrze? Które rozwiązania warto zachować i dlaczego?
-2. Jakie problemy widzisz? Dla każdego powiedz:
-   - gdzie jest (plik / metoda),
-   - dlaczego to problem (np. niestabilność testów, fałszywie zielone testy, utrzymanie, bezpieczeństwo),
-   - jak byś to poprawił.
-3. Które z problemów naprawiłbyś w pierwszej kolejności?
+1. What is done well? Which solutions are worth keeping, and why?
+2. What problems do you see? For each one, say:
+   - where it is (file / method),
+   - why it is a problem (for example flaky tests, tests that pass incorrectly, maintenance, security),
+   - how you would fix it.
+3. Which of the problems would you fix first?
 
-Wszystkie testy w tej wersji przechodzą. To nie znaczy, że są poprawne.
+All tests in this version pass. That does not mean they are correct.
 
-## Uruchomienie (opcjonalnie)
+## Running the tests (optional)
 
 ```
 npm install
