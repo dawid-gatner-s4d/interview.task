@@ -1,0 +1,16 @@
+{
+	"name": "s4d-interview-task",
+	"version": "0.0.1",
+	"private": true,
+	"scripts": {
+		"cy:open": "cypress open --e2e --browser chrome",
+		"cy:run": "cypress run --browser chrome --headless",
+		"cy:run:ecom": "cypress run --browser chrome --headless --spec \"cypress/e2e/TEST/Ecom/**/*.cy.js\"",
+		"cy:run:api": "cypress run --browser chrome --headless --spec \"cypress/e2e/TEST/Services/**/*.cy.js\""
+	},
+	"dependencies": {
+		"cypress": "^15.21.1",
+		"dotenv": "^16.4.5",
+		"prettier": "^3.6.2"
+	}
+}
